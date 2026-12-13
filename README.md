@@ -26,10 +26,11 @@ I work where **software engineering meets cybersecurity governance**: I build sy
 
 | Project | Description | Stack |
 |---|---|---|
-| [CEMS-Architecture](https://github.com/Ahmad-Ayman-Yousef/CEMS-Architecture) | Clubs & Events Management System, led as project lead. 2nd place at the Boeing Engineering Student Competition | Web · RBAC · DB design |
+| [cems_project](https://github.com/Ahmad-Ayman-Yousef/cems_project) | Clubs & Events Management System (CEMS), led as project lead. 2nd place at the Boeing Engineering Student Competition. Backend logic, database schema and role-based access control | PHP · MySQL · RBAC |
+| [CEMS-Architecture](https://github.com/Ahmad-Ayman-Yousef/CEMS-Architecture) | System architecture and design for CEMS | Architecture · DB design |
 | [TA_system](https://github.com/Ahmad-Ayman-Yousef/TA_system) | Role-based platform for TA assignments, workload distribution and task tracking | PHP · Bootstrap · MySQL |
 | [Event-Networking-App](https://github.com/Ahmad-Ayman-Yousef/Event-Networking-App) | Android app for student interaction around campus events | Java · Firebase |
-| [IoT-Smart-Lighting-System](https://github.com/Ahmad-Ayman-Yousef/IoT-Smart-Lighting-System) | Automated lighting control with device communication and access control | C++ · ESP32 · MQTT |
+| [IoT-Smart-Lighting-System](https://github.com/Ahmad-Ayman-Yousef/IoT-Smart-Lighting-System) | Automated lighting control with device communication and access control | C++ · ESP32 · MQTT · Adafruit IO · IFTTT |
 
 ---
 
